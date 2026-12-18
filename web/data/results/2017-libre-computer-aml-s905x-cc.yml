@@ -23,7 +23,7 @@ gpu:
   glmark2: null
   vkmark: null
   gravitymark: null
-memory:
+memory_mb_sec:
   memcpy: null
   memset: null
 phoronix:

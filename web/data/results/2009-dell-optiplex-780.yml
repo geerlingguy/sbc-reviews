@@ -25,7 +25,7 @@ gpu:
   gravitymark: null
 ai_cpu:
   llama3.2_3b: 1.09
-memory:
+memory_mb_sec:
   memcpy: 3352.9
   memset: 2355.1
 phoronix:
