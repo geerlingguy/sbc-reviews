@@ -1,0 +1,43 @@
+# Example board data file. Copy this to web/data/results/<board-year>-<slug>.yml
+# and fill in the values for a new review. Fields marked `# optional` are not
+# needed by the site templates; the CI check (scripts/check_results_data.py)
+# only enforces the required ones.
+name: Example Board 2026          # Board name as shown in the results table
+arch: aarch64                     # amd64, aarch64, etc.
+link: https://github.com/geerlingguy/sbc-reviews/issues/0  # Link to the review issue
+price_as_tested: 99.0             # optional; USD price, shown in the table and comparison
+year: 2026                        # Year the board was released
+issue_date: 2026-01-01            # Date of the linked review issue; orders the results table
+geekbench_6:
+  single: 1000
+  multi: 5000
+geekbench_5:                      # optional
+  single: null
+  multi: null
+geekbench_7:                       # optional
+  single: null
+  multi: null
+hpl_gflops: 10.0
+power_watts:
+  idle: 1.0
+  stress: 10.0
+  geekbench: 3.0                  # optional
+  hpl: 5.0                        # optional; enables the "HPL Efficiency" column
+network_mbps:
+  primary: 940
+  wifi: 500
+gpu:
+  glmark2: 3000
+  vkmark: 10000
+  gravitymark: 100                # optional
+ai_cpu:                           # optional; Llama 3.2 3B tokens/sec
+  llama3.2_3b: 10.0
+memory_mb_sec:                    # optional
+  memcpy: 20000.0
+  memset: 40000.0
+phoronix:
+  encode_mp3_sec: 10.0
+  x264_1080p_fps: 50.0
+  x264_4k_fps: 10.0
+  phpbench: 1000000
+  linux_recompile_sec: 200.0
