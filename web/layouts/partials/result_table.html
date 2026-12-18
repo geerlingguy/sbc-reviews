@@ -28,13 +28,16 @@
       </tr>
     </thead>
     <tbody>
-{{- /* One file per board, named <board-year>-<slug>.yml. The table is ordered by issue_date (the
-   linked GitHub issue's creation date), newest review first. */ -}}
+{{- /* One file per board, named <board-year>-<slug>.yml. The table is ordered by board year
+   (newest first), then issue_date (the linked GitHub issue's creation date) descending within
+   a year. sort_key = year + issue_date (both fixed-width), so a plain string sort is
+   equivalent to a two-key sort. */ -}}
 {{- $bs := slice -}}
 {{- range .Site.Data.results }}
-  {{- $bs = $bs | append . }}
+  {{- $bs = $bs | append (dict "sort_key" (print .year .issue_date) "board" .) -}}
 {{- end -}}
-{{- range $row := sort $bs "issue_date" "desc" }}
+{{- range $item := sort $bs "sort_key" "desc" }}
+  {{- $row := $item.board }}
       <tr>
         <td class="select-col"><input type="checkbox" class="compare-select" value="{{ urlize $row.name }}" aria-label="Select {{ $row.name }} for comparison"></td>
         <td><a href="{{ $row.link }}">{{ $row.name }}</a></td>
