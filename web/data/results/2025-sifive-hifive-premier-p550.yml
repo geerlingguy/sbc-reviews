@@ -1,0 +1,35 @@
+name: SiFive HiFive Premier P550
+arch: riscv64
+link: https://github.com/geerlingguy/sbc-reviews/issues/65
+price_as_tested: 399.0
+year: 2025
+geekbench_6:
+  single: 136
+  multi: 424
+geekbench_5:
+  single: null
+  multi: null
+hpl_gflops: 7.181
+power_watts:
+  idle: 7.2
+  stress: 8.5
+  geekbench: 9.2
+  hpl: 8.9
+network_mbps:
+  primary: 942
+  wifi: null
+gpu:
+  glmark2: 1241
+  vkmark: null
+  gravitymark: null
+ai_cpu:
+  llama3.2_3b: 0.24
+memory_mb_sec:
+  memcpy: 1126.1
+  memset: 10086.3
+phoronix:
+  encode_mp3_sec: null
+  x264_1080p_fps: null
+  x264_4k_fps: null
+  phpbench: 81276
+  linux_recompile_sec: 2488.688

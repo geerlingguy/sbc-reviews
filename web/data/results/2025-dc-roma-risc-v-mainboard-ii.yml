@@ -1,0 +1,35 @@
+name: DC-ROMA RISC-V Mainboard II
+arch: aarch64
+link: https://github.com/geerlingguy/sbc-reviews/issues/82
+price_as_tested: 349.0
+year: 2025
+geekbench_6:
+  single: 174
+  multi: 640
+geekbench_5:
+  single: null
+  multi: null
+hpl_gflops: 17.759
+power_watts:
+  idle: 25.1
+  stress: 31.7
+  geekbench: 32.1
+  hpl: 32.9
+network_mbps:
+  primary: null
+  wifi: 637
+gpu:
+  glmark2: 936
+  vkmark: null
+  gravitymark: null
+ai_cpu:
+  llama3.2_3b: 0.31
+memory_mb_sec:
+  memcpy: 4335.0
+  memset: 7837.1
+phoronix:
+  encode_mp3_sec: null
+  x264_1080p_fps: null
+  x264_4k_fps: null
+  phpbench: 104733
+  linux_recompile_sec: 2852.438

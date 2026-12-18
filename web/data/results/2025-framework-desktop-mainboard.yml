@@ -1,0 +1,35 @@
+name: Framework Desktop Mainboard
+arch: x86_64
+link: https://github.com/geerlingguy/sbc-reviews/issues/80
+price_as_tested: 2000.0
+year: 2025
+geekbench_6:
+  single: 3030
+  multi: 21922
+geekbench_5:
+  single: null
+  multi: null
+hpl_gflops: 307.84
+power_watts:
+  idle: 12.5
+  stress: 154.7
+  geekbench: 146
+  hpl: 135.7
+network_mbps:
+  primary: 4710
+  wifi: null
+gpu:
+  glmark2: 29515
+  vkmark: 49231
+  gravitymark: 76622
+ai_cpu:
+  llama3.2_3b: 88.14
+memory_mb_sec:
+  memcpy: 40108.9
+  memset: 87463.7
+phoronix:
+  encode_mp3_sec: null
+  x264_1080p_fps: 266.59
+  x264_4k_fps: 70.18
+  phpbench: 1381266
+  linux_recompile_sec: 57.66

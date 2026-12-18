@@ -1,0 +1,35 @@
+name: Raspberry Pi 500
+arch: aarch64
+link: https://github.com/geerlingguy/sbc-reviews/issues/60
+price_as_tested: 90.0
+year: 2024
+geekbench_6:
+  single: 892
+  multi: 2112
+geekbench_5:
+  single: null
+  multi: null
+hpl_gflops: 35.586
+power_watts:
+  idle: 3.1
+  stress: 9
+  geekbench: null
+  hpl: 11
+network_mbps:
+  primary: 938
+  wifi: 268
+gpu:
+  glmark2: 1907
+  vkmark: null
+  gravitymark: null
+ai_cpu:
+  llama3.2_3b: 4.53
+memory_mb_sec:
+  memcpy: 5557.5
+  memset: 14013.8
+phoronix:
+  encode_mp3_sec: 11.924
+  x264_1080p_fps: 18.38
+  x264_4k_fps: 4.17
+  phpbench: 434379
+  linux_recompile_sec: 2486.594

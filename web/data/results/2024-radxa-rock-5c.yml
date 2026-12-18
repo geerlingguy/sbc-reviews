@@ -1,0 +1,35 @@
+name: Radxa Rock 5C
+arch: aarch64
+link: https://github.com/geerlingguy/sbc-reviews/issues/41
+price_as_tested: 59.9
+year: 2024
+geekbench_6:
+  single: 761
+  multi: 2928
+geekbench_5:
+  single: null
+  multi: null
+hpl_gflops: 49.285
+power_watts:
+  idle: 1.6
+  stress: 9.5
+  geekbench: 10
+  hpl: 12.4
+network_mbps:
+  primary: 937
+  wifi: null
+gpu:
+  glmark2: 275
+  vkmark: null
+  gravitymark: null
+ai_cpu:
+  llama3.2_3b: null
+memory_mb_sec:
+  memcpy: 12507.5
+  memset: 29477.5
+phoronix:
+  encode_mp3_sec: 12.496
+  x264_1080p_fps: 20.9
+  x264_4k_fps: 4.22
+  phpbench: 413840
+  linux_recompile_sec: 1787.702

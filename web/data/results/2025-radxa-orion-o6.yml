@@ -1,0 +1,35 @@
+name: Radxa Orion O6
+arch: aarch64
+link: https://github.com/geerlingguy/sbc-reviews/issues/62
+price_as_tested: 251.0
+year: 2025
+geekbench_6:
+  single: 1228
+  multi: 6009
+geekbench_5:
+  single: null
+  multi: null
+hpl_gflops: 124.42
+power_watts:
+  idle: 14.2
+  stress: 24.9
+  geekbench: 27.3
+  hpl: 35.7
+network_mbps:
+  primary: null
+  wifi: null
+gpu:
+  glmark2: null
+  vkmark: null
+  gravitymark: null
+ai_cpu:
+  llama3.2_3b: 9.33
+memory_mb_sec:
+  memcpy: 11352.6
+  memset: 48439.3
+phoronix:
+  encode_mp3_sec: 8.724
+  x264_1080p_fps: 50.79
+  x264_4k_fps: 11.95
+  phpbench: 611861
+  linux_recompile_sec: 776.221

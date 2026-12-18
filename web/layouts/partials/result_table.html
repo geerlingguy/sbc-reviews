@@ -28,7 +28,12 @@
       </tr>
     </thead>
     <tbody>
-      {{ range .Site.Data.results.items }}
+{{- $boards := .Site.Data.results }}
+{{- $items := slice }}
+{{- range $boards.index.order }}
+  {{- $items = $items | append (index $boards .) }}
+{{- end }}
+      {{ range $items }}
       <tr>
         <td class="select-col"><input type="checkbox" class="compare-select" value="{{ urlize .name }}" aria-label="Select {{ .name }} for comparison"></td>
         <td><a href="{{ .link }}">{{ .name }}</a></td>
