@@ -1,9 +1,7 @@
 {{- /* Map of urlized name -> result, matching checkbox values on the results table. */ -}}
 {{- $results := dict -}}
-{{- $boards := .Site.Data.results -}}
-{{- range $boards.index.order -}}
-  {{- $r := index $boards . -}}
-  {{- $results = merge $results (dict (urlize $r.name) $r) -}}
+{{- range .Site.Data.results -}}
+  {{- $results = merge $results (dict (urlize .name) .) -}}
 {{- end -}}
 
 <p class="comparison-back"><a href="{{ "/" | relURL }}">&larr; Back to all results</a></p>
