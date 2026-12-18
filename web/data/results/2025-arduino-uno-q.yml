@@ -1,0 +1,36 @@
+name: Arduino Uno Q
+arch: aarch64
+link: https://github.com/geerlingguy/sbc-reviews/issues/83
+price_as_tested: 44.0
+year: 2025
+issue_date: 2025-10-25
+geekbench_6:
+  single: 187
+  multi: 530
+geekbench_5:
+  single: null
+  multi: null
+hpl_gflops: 9.597
+power_watts:
+  idle: 0.5
+  stress: 1.9
+  geekbench: 2.5
+  hpl: 3.5
+network_mbps:
+  primary: null
+  wifi: 277
+gpu:
+  glmark2: 290
+  vkmark: 741
+  gravitymark: null
+ai_cpu:
+  llama3.2_3b: null
+memory_mb_sec:
+  memcpy: 2225.5
+  memset: 11793.2
+phoronix:
+  encode_mp3_sec: 37.043
+  x264_1080p_fps: null
+  x264_4k_fps: null
+  phpbench: 107127
+  linux_recompile_sec: null

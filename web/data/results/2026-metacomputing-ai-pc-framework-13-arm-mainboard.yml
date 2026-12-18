@@ -1,0 +1,36 @@
+name: MetaComputing AI PC Framework 13 Arm Mainboard
+arch: aarch64
+link: https://github.com/geerlingguy/sbc-reviews/issues/103
+price_as_tested: 798.0
+year: 2026
+issue_date: 2026-03-26
+geekbench_6:
+  single: 1306
+  multi: 6477
+geekbench_5:
+  single: null
+  multi: null
+hpl_gflops: 56.391
+power_watts:
+  idle: 7.9
+  stress: 26.5
+  geekbench: 25.7
+  hpl: 26.4
+network_mbps:
+  primary: null
+  wifi: 238
+gpu:
+  glmark2: 3723
+  vkmark: null
+  gravitymark: 7627
+ai_cpu:
+  llama3.2_3b: 13.1
+memory_mb_sec:
+  memcpy: 16635.8
+  memset: 47816.0
+phoronix:
+  encode_mp3_sec: 8.32
+  x264_1080p_fps: 52.67
+  x264_4k_fps: 12.53
+  phpbench: 626464
+  linux_recompile_sec: 812.792

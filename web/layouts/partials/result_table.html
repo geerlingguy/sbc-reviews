@@ -28,14 +28,13 @@
       </tr>
     </thead>
     <tbody>
-{{- /* One file per board, named <date>-<slug>.yml; range iterates the map in key order, and the
-   index sequence below walks it in reverse so the newest review appears first. */ -}}
+{{- /* One file per board, named <board-year>-<slug>.yml. The table is ordered by issue_date (the
+   linked GitHub issue's creation date), newest review first. */ -}}
 {{- $bs := slice -}}
 {{- range .Site.Data.results }}
   {{- $bs = $bs | append . }}
 {{- end -}}
-{{- range $i := seq (sub (len $bs) 1) 0 }}
-      {{ $row := index $bs $i }}
+{{- range $row := sort $bs "issue_date" "desc" }}
       <tr>
         <td class="select-col"><input type="checkbox" class="compare-select" value="{{ urlize $row.name }}" aria-label="Select {{ $row.name }} for comparison"></td>
         <td><a href="{{ $row.link }}">{{ $row.name }}</a></td>

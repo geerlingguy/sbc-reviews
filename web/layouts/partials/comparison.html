@@ -1,7 +1,14 @@
-{{- /* Map of urlized name -> result, matching checkbox values on the results table. */ -}}
+{{- /* Map of urlized name -> result, matching checkbox values on the results table. The issue_date
+   field is excluded so it never leaks into the embedded comparison JSON. */ -}}
 {{- $results := dict -}}
 {{- range .Site.Data.results -}}
-  {{- $results = merge $results (dict (urlize .name) .) -}}
+  {{- $clean := dict -}}
+  {{- range $k, $v := . -}}
+    {{- if ne $k "issue_date" -}}
+      {{- $clean = merge $clean (dict $k $v) -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $results = merge $results (dict (urlize .name) $clean) -}}
 {{- end -}}
 
 <p class="comparison-back"><a href="{{ "/" | relURL }}">&larr; Back to all results</a></p>

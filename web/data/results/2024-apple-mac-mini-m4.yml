@@ -1,0 +1,36 @@
+name: Apple Mac mini M4
+arch: aarch64
+link: https://github.com/geerlingguy/sbc-reviews/issues/57
+price_as_tested: 1499.0
+year: 2024
+issue_date: 2024-11-11
+geekbench_6:
+  single: 3678
+  multi: 14678
+geekbench_5:
+  single: null
+  multi: null
+hpl_gflops: 299.93
+power_watts:
+  idle: 4.1
+  stress: 31.2
+  geekbench: 36
+  hpl: 39.6
+network_mbps:
+  primary: 9400
+  wifi: null
+gpu:
+  glmark2: null
+  vkmark: null
+  gravitymark: null
+ai_cpu:
+  llama3.2_3b: 41.31
+memory_mb_sec:
+  memcpy: 44986.9
+  memset: 69795.4
+phoronix:
+  encode_mp3_sec: 4.25
+  x264_1080p_fps: 108.5
+  x264_4k_fps: 25.27
+  phpbench: 932720
+  linux_recompile_sec: 383.776

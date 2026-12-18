@@ -1,0 +1,36 @@
+name: Raspberry Pi CM5
+arch: aarch64
+link: https://github.com/geerlingguy/sbc-reviews/issues/58
+price_as_tested: 70.0
+year: 2024
+issue_date: 2024-11-27
+geekbench_6:
+  single: 892
+  multi: 2128
+geekbench_5:
+  single: null
+  multi: null
+hpl_gflops: 32.152
+power_watts:
+  idle: 2.4
+  stress: 8.5
+  geekbench: 8.2
+  hpl: 9.4
+network_mbps:
+  primary: 938
+  wifi: 249
+gpu:
+  glmark2: 1916
+  vkmark: null
+  gravitymark: null
+ai_cpu:
+  llama3.2_3b: 4.58
+memory_mb_sec:
+  memcpy: 6012.7
+  memset: 12646.0
+phoronix:
+  encode_mp3_sec: 11.708
+  x264_1080p_fps: 17.63
+  x264_4k_fps: 4.08
+  phpbench: 431800
+  linux_recompile_sec: 2110.457
