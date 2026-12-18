@@ -1,0 +1,34 @@
+name: Libre Computer AML-S905X-CC
+arch: aarch64
+link: https://github.com/geerlingguy/sbc-reviews/issues/17
+price_as_tested: 35.0
+year: 2017
+issue_date: 2023-03-02
+geekbench_6:
+  single: null
+  multi: null
+geekbench_5:
+  single: null
+  multi: null
+hpl_gflops: null
+power_watts:
+  idle: 1.3
+  stress: 2.4
+  geekbench: null
+  hpl: null
+network_mbps:
+  primary: 94.7
+  wifi: null
+gpu:
+  glmark2: null
+  vkmark: null
+  gravitymark: null
+memory:
+  memcpy: null
+  memset: null
+phoronix:
+  encode_mp3_sec: null
+  x264_1080p_fps: null
+  x264_4k_fps: null
+  phpbench: null
+  linux_recompile_sec: null

@@ -1,0 +1,36 @@
+name: Orange Pi Compute Module 4
+arch: aarch64
+link: https://github.com/geerlingguy/sbc-reviews/issues/26
+price_as_tested: 43.99
+year: 2023
+issue_date: 2023-11-03
+geekbench_6:
+  single: 144
+  multi: 416
+geekbench_5:
+  single: null
+  multi: null
+hpl_gflops: 5.604
+power_watts:
+  idle: 1.7
+  stress: 2.9
+  geekbench: 3.7
+  hpl: 4.0
+network_mbps:
+  primary: 942
+  wifi: 159
+gpu:
+  glmark2: null
+  vkmark: null
+  gravitymark: null
+ai_cpu:
+  llama3.2_3b: null
+memory_mb_sec:
+  memcpy: 2252.5
+  memset: 4397.3
+phoronix:
+  encode_mp3_sec: 59.051
+  x264_1080p_fps: 2.58
+  x264_4k_fps: 0.59
+  phpbench: 78381
+  linux_recompile_sec: 14862.769

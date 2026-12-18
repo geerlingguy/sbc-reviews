@@ -1,0 +1,36 @@
+name: Minisforum MS-R1
+arch: aarch64
+link: https://github.com/geerlingguy/sbc-reviews/issues/89
+price_as_tested: 695.9
+year: 2025
+issue_date: 2025-11-10
+geekbench_6:
+  single: 1336
+  multi: 6773
+geekbench_5:
+  single: null
+  multi: null
+hpl_gflops: 143.03
+power_watts:
+  idle: 17
+  stress: 30.3
+  geekbench: 34.7
+  hpl: 39
+network_mbps:
+  primary: 9400
+  wifi: 925
+gpu:
+  glmark2: 6322
+  vkmark: null
+  gravitymark: 3037
+ai_cpu:
+  llama3.2_3b: 12.12
+memory_mb_sec:
+  memcpy: 16556.4
+  memset: 41295.1
+phoronix:
+  encode_mp3_sec: 8.762
+  x264_1080p_fps: 53.43
+  x264_4k_fps: 12.93
+  phpbench: 649067
+  linux_recompile_sec: 896.561

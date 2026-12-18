@@ -1,0 +1,36 @@
+name: LattePanda Mu
+arch: x86_64
+link: https://github.com/geerlingguy/sbc-reviews/issues/42
+price_as_tested: 139.0
+year: 2024
+issue_date: 2024-05-03
+geekbench_6:
+  single: 1257
+  multi: 3393
+geekbench_5:
+  single: null
+  multi: null
+hpl_gflops: 62.851
+power_watts:
+  idle: 5.5
+  stress: 22.1
+  geekbench: 25
+  hpl: 25
+network_mbps:
+  primary: 942
+  wifi: null
+gpu:
+  glmark2: 1716
+  vkmark: null
+  gravitymark: null
+ai_cpu:
+  llama3.2_3b: null
+memory_mb_sec:
+  memcpy: 10790.2
+  memset: 11019.0
+phoronix:
+  encode_mp3_sec: 9.357
+  x264_1080p_fps: 29.64
+  x264_4k_fps: 6.82
+  phpbench: 740012
+  linux_recompile_sec: 444.886

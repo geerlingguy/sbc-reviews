@@ -28,38 +28,44 @@
       </tr>
     </thead>
     <tbody>
-      {{ range .Site.Data.results.items }}
+{{- /* One file per board, named <board-year>-<slug>.yml. The table is ordered by issue_date (the
+   linked GitHub issue's creation date), newest review first. */ -}}
+{{- $bs := slice -}}
+{{- range .Site.Data.results }}
+  {{- $bs = $bs | append . }}
+{{- end -}}
+{{- range $row := sort $bs "issue_date" "desc" }}
       <tr>
-        <td class="select-col"><input type="checkbox" class="compare-select" value="{{ urlize .name }}" aria-label="Select {{ .name }} for comparison"></td>
-        <td><a href="{{ .link }}">{{ .name }}</a></td>
-        <td>{{ .year }}</td>
-        {{ if .price_as_tested }}
-          <td>{{ .price_as_tested | lang.FormatCurrency 2 "USD" }}</td>
+        <td class="select-col"><input type="checkbox" class="compare-select" value="{{ urlize $row.name }}" aria-label="Select {{ $row.name }} for comparison"></td>
+        <td><a href="{{ $row.link }}">{{ $row.name }}</a></td>
+        <td>{{ $row.year }}</td>
+        {{ if $row.price_as_tested }}
+          <td>{{ $row.price_as_tested | lang.FormatCurrency 2 "USD" }}</td>
         {{ else }}
           <td></td>
         {{ end }}
-        <td>{{ .arch }}</td>
-        <td>{{ .geekbench_6.single }}</td>
-        <td>{{ .geekbench_6.multi }}</td>
-        <td>{{ .hpl_gflops }}</td>
-        {{ if and .power_watts.hpl (ne .power_watts.hpl 0) }}
-          <td>{{ (div (float .hpl_gflops) (float .power_watts.hpl)) | printf "%.2f" }}</td>
+        <td>{{ $row.arch }}</td>
+        <td>{{ $row.geekbench_6.single }}</td>
+        <td>{{ $row.geekbench_6.multi }}</td>
+        <td>{{ $row.hpl_gflops }}</td>
+        {{ if and $row.power_watts.hpl (ne $row.power_watts.hpl 0) }}
+          <td>{{ (div (float $row.hpl_gflops) (float $row.power_watts.hpl)) | printf "%.2f" }}</td>
         {{ else }}
           <td></td>
         {{ end }}
-        <td>{{ .power_watts.idle }}</td>
-        <td>{{ .power_watts.stress }}</td>
-        <td>{{ .network_mbps.primary }}</td>
-        <td>{{ .network_mbps.wifi }}</td>
-        <td>{{ .gpu.glmark2 }}</td>
-        <td>{{ .gpu.vkmark }}</td>
-        <td>{{ .memory_mb_sec.memcpy }}</td>
-        <td>{{ .memory_mb_sec.memset }}</td>
-        <td>{{ .phoronix.encode_mp3_sec }}</td>
-        <td>{{ .phoronix.x264_1080p_fps }}</td>
-        <td>{{ .phoronix.x264_4k_fps }}</td>
-        <td>{{ .phoronix.phpbench }}</td>
-        <td>{{ .phoronix.linux_recompile_sec }}</td>
+        <td>{{ $row.power_watts.idle }}</td>
+        <td>{{ $row.power_watts.stress }}</td>
+        <td>{{ $row.network_mbps.primary }}</td>
+        <td>{{ $row.network_mbps.wifi }}</td>
+        <td>{{ $row.gpu.glmark2 }}</td>
+        <td>{{ $row.gpu.vkmark }}</td>
+        <td>{{ $row.memory_mb_sec.memcpy }}</td>
+        <td>{{ $row.memory_mb_sec.memset }}</td>
+        <td>{{ $row.phoronix.encode_mp3_sec }}</td>
+        <td>{{ $row.phoronix.x264_1080p_fps }}</td>
+        <td>{{ $row.phoronix.x264_4k_fps }}</td>
+        <td>{{ $row.phoronix.phpbench }}</td>
+        <td>{{ $row.phoronix.linux_recompile_sec }}</td>
       </tr>
       {{ end }}
     </tbody>
